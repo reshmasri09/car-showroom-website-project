@@ -227,3 +227,40 @@ ul {
 .text-link:hover {
     color: #f59e0b;
 }
+
+/* COMPARISON TABLE */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.compare-table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.compare-table th {
+    color: #f59e0b;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    padding: 16px 12px;
+    border-bottom: 1px solid #374151;
+}
+
+.compare-table td {
+    color: #d1d5db;
+    padding: 18px 12px;
+    border-bottom: 1px solid #262626;
+}
+
+.model-name {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.disclaimer {
+    color: #6b7280;
+    font-size: 0.8rem;
+    margin-top: 20px;
+}
