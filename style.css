@@ -264,3 +264,55 @@ ul {
     font-size: 0.8rem;
     margin-top: 20px;
 }
+/* FEATURED MODEL DETAILS (FLEXBOX) */
+.details-flex {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+}
+
+.details-media,
+.details-info {
+    flex: 1 1 360px;
+}
+
+.details-media img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+.details-info h3 {
+    font-size: 2rem;
+    margin-bottom: 14px;
+}
+
+.details-copy {
+    color: #9ca3af;
+    margin-bottom: 28px;
+}
+
+.specs-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.spec-item {
+    flex: 1 1 140px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.spec-item span {
+    color: #6b7280;
+    font-size: 0.8rem;
+}
+
+.spec-item strong {
+    font-size: 1.15rem;
+}
