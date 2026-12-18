@@ -364,3 +364,50 @@ ul {
 .centered-disclaimer {
     text-align: center;
 }
+/* FOOTER (FLEXBOX) */
+.site-footer {
+    background-color: #090909;
+    border-top: 1px solid #262626;
+    padding: 48px 32px 28px;
+}
+
+.footer-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 32px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-logo {
+    display: block;
+    font-size: 1.8rem;
+}
+
+.footer-tagline {
+    color: #6b7280;
+    margin-top: 10px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #9ca3af;
+    font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+    color: #f59e0b;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 36px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid #262626;
+    text-align: center;
+    color: #6b7280;
+    font-size: 0.85rem;
+}
