@@ -316,3 +316,9 @@ ul {
 .spec-item strong {
     font-size: 1.15rem;
 }
+* ABOUT SECTION */
+.about-copy {
+    color: #9ca3af;
+    max-width: 720px;
+    margin: 0 auto;
+}
