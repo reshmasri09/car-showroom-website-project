@@ -158,3 +158,72 @@ ul {
     margin-bottom: 32px;
     max-width: 540px;
 }
+/* MODELS SECTION (FLEXBOX) */
+#models .section-heading,
+#models .models-flex,
+#compare .section-heading,
+#compare .table-wrapper,
+#compare .disclaimer,
+#details .section-heading,
+#details .details-flex {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.models-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+.model-card {
+    background-color: #1b1b1b;
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.model-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-body {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-tag {
+    color: #f59e0b;
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
+    margin-bottom: 10px;
+}
+
+.card-body h3 {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+}
+
+.card-specs {
+    color: #9ca3af;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.text-link {
+    align-self: flex-start;
+    border-bottom: 1px solid #f59e0b;
+    font-size: 0.85rem;
+    padding-bottom: 6px;
+    margin-top: auto;
+}
+
+.text-link:hover {
+    color: #f59e0b;
+}
