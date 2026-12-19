@@ -187,8 +187,6 @@ Through this group project, we gained practical experience in:
 
 ## 👨‍💻 Developed By
 
-**Team AURA Automobiles**
-
 - Reshma
 - Siddharth Reddy
 - Sharukh
@@ -199,4 +197,3 @@ Through this group project, we gained practical experience in:
 
 ⭐ This project represents our practical learning experience in frontend web development through teamwork, creativity, and hands-on implementation.
 
-© 2026 AURA Automobiles. All Rights Reserved.
