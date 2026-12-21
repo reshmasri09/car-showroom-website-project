@@ -419,3 +419,65 @@ ul {
     color: #6b7280;
     font-size: 13.6px;
 }
+
+/* Small Devices Media Query */
+@media (max-width: 480px) {
+    .section-container {
+        padding: 48px 16px;
+    }
+
+    .section-heading h2,
+    .centered-section h2 {
+        font-size: 24px;
+    }
+
+    /* Navbar */
+    .brand-logo {
+        font-size: 20px;
+        letter-spacing: 2.5px;
+    }
+
+    .nav-links {
+        gap: 14px;
+        font-size: 13.5px;
+    }
+
+    /* Hero */
+    .hero-section {
+        min-height: 440px;
+        padding: 40px 16px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* Model Cards */
+    .model-card {
+        flex: 1 1 100%;
+    }
+
+    .model-card img {
+        height: 200px;
+    }
+
+    /* Specs Grid */
+    .specs-flex {
+        gap: 16px;
+    }
+
+    .spec-item {
+        flex: 1 1 120px;
+    }
+
+    /* Form */
+    .form-row input,
+    .form-row select {
+        flex: 1 1 100%;
+    }
+}
