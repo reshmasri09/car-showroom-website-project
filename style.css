@@ -27,17 +27,17 @@ ul {
 /* SHARED COMPONENTS */
 .eyebrow {
     color: #f59e0b;
-    font-size: 12.8px;
-    letter-spacing: 2.56px;
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
     margin-bottom: 12px;
     text-transform: uppercase;
 }
 
 .btn {
     display: inline-block;
-    font-size: 13.6px;
+    font-size: 0.85rem;
     font-weight: 700;
-    letter-spacing: 0.816px;
+    letter-spacing: 0.06em;
     padding: 14px 24px;
     transition: background-color 0.2s ease;
 }
@@ -72,7 +72,7 @@ ul {
 
 .section-heading h2,
 .centered-section h2 {
-    font-size: 35.2px;
+    font-size: 2.2rem;
     margin-bottom: 14px;
 }
 
@@ -105,9 +105,9 @@ ul {
 }
 
 .brand-logo {
-    font-size: 24px;
+    font-size: 1.5rem;
     font-weight: 700;
-    letter-spacing: 3.84px;
+    letter-spacing: 0.16em;
 }
 
 .brand-logo span {
@@ -120,13 +120,12 @@ ul {
     align-items: center;
     gap: 28px;
     color: #d1d5db;
-    font-size: 14.4px;
+    font-size: 0.9rem;
 }
 
 .nav-links a:hover {
     color: #f59e0b;
 }
-
 /* HERO SECTION (FLEXBOX) */
 .hero-section {
     display: flex;
@@ -147,7 +146,7 @@ ul {
 }
 
 .hero-content h1 {
-    font-size: 48px;
+    font-size: 3rem;
     line-height: 1.1;
     margin-bottom: 20px;
 }
@@ -158,11 +157,10 @@ ul {
 
 .hero-description {
     color: #d1d5db;
-    font-size: 16.8px;
+    font-size: 1.05rem;
     margin-bottom: 32px;
     max-width: 540px;
 }
-
 /* MODELS SECTION (FLEXBOX) */
 #models .section-heading,
 #models .models-flex,
@@ -205,26 +203,26 @@ ul {
 
 .card-tag {
     color: #f59e0b;
-    font-size: 12px;
-    letter-spacing: 1.68px;
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
     margin-bottom: 10px;
 }
 
 .card-body h3 {
-    font-size: 25.6px;
+    font-size: 1.6rem;
     margin-bottom: 12px;
 }
 
 .card-specs {
     color: #9ca3af;
-    font-size: 14.4px;
+    font-size: 0.9rem;
     margin-bottom: 20px;
 }
 
 .text-link {
     align-self: flex-start;
     border-bottom: 1px solid #f59e0b;
-    font-size: 13.6px;
+    font-size: 0.85rem;
     padding-bottom: 6px;
     margin-top: auto;
 }
@@ -247,8 +245,8 @@ ul {
 
 .compare-table th {
     color: #f59e0b;
-    font-size: 13.6px;
-    letter-spacing: 1.088px;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
     padding: 16px 12px;
     border-bottom: 1px solid #374151;
 }
@@ -266,10 +264,9 @@ ul {
 
 .disclaimer {
     color: #6b7280;
-    font-size: 12.8px;
+    font-size: 0.8rem;
     margin-top: 20px;
 }
-
 /* FEATURED MODEL DETAILS (FLEXBOX) */
 .details-flex {
     display: flex;
@@ -291,7 +288,7 @@ ul {
 }
 
 .details-info h3 {
-    font-size: 32px;
+    font-size: 2rem;
     margin-bottom: 14px;
 }
 
@@ -316,20 +313,18 @@ ul {
 
 .spec-item span {
     color: #6b7280;
-    font-size: 12.8px;
+    font-size: 0.8rem;
 }
 
 .spec-item strong {
-    font-size: 18.4px;
+    font-size: 1.15rem;
 }
-
 /* ABOUT SECTION */
 .about-copy {
     color: #9ca3af;
     max-width: 720px;
     margin: 0 auto;
 }
-
 /* TEST DRIVE FORM (FLEXBOX) */
 .form-wrapper {
     max-width: 700px;
@@ -360,7 +355,7 @@ ul {
     color: #ffffff;
     border: 1px solid #374151;
     padding: 14px 16px;
-    font-size: 15.2px;
+    font-size: 0.95rem;
     outline: none;
 }
 
@@ -372,7 +367,6 @@ ul {
 .centered-disclaimer {
     text-align: center;
 }
-
 /* FOOTER (FLEXBOX) */
 .site-footer {
     background-color: #090909;
@@ -391,7 +385,7 @@ ul {
 
 .footer-logo {
     display: block;
-    font-size: 28.8px;
+    font-size: 1.8rem;
 }
 
 .footer-tagline {
@@ -404,7 +398,7 @@ ul {
     flex-direction: column;
     gap: 8px;
     color: #9ca3af;
-    font-size: 14.4px;
+    font-size: 0.9rem;
 }
 
 .footer-links a:hover {
@@ -415,7 +409,8 @@ ul {
     max-width: 1200px;
     margin: 36px auto 0;
     padding-top: 20px;
+    border-top: 1px solid #262626;
     text-align: center;
     color: #6b7280;
-    font-size: 13.6px;
+    font-size: 0.85rem;
 }
