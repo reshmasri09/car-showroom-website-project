@@ -481,3 +481,75 @@ ul {
         flex: 1 1 100%;
     }
 }
+/* Tablets and Large Phones (768px and below) */
+@media (max-width: 768px) {
+    .section-container {
+        padding: 64px 20px;
+    }
+
+    .section-heading {
+        margin-bottom: 32px;
+    }
+
+    .section-heading h2,
+    .centered-section h2 {
+        font-size: 28px;
+    }
+
+    /* Navbar */
+    .navbar {
+        flex-direction: column;
+        justify-content: center;
+        padding: 16px 20px;
+        gap: 14px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 18px;
+    }
+
+    /* Hero */
+    .hero-section {
+        min-height: 480px;
+        padding: 48px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-description {
+        font-size: 15.5px;
+    }
+
+    /* Featured Model Details */
+    .details-flex {
+        gap: 28px;
+    }
+
+    .details-media,
+    .details-info {
+        flex: 1 1 100%;
+    }
+
+    .details-media img {
+        height: 280px;
+    }
+
+    .details-info h3 {
+        font-size: 26px;
+    }
+
+    /* Footer */
+    .site-footer {
+        padding: 40px 20px 24px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        gap: 24px;
+    }
+}
